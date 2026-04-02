@@ -1,0 +1,1 @@
+"Please extract the file before proceeding. To do this, right-click on the compressed file and select 'Extract All', then choose your desired location and confirm."

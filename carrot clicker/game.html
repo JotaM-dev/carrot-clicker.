@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrot Clicker - Jogo</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- Css -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="game-body">
+    <!-- News Ticker -->
+    <div class="news-ticker">
+        <span class="news-label">Notícias:</span>
+        <div class="news-content" id="news-text">Bem-vindo ao Carrot Clicker! Plante sua primeira cenoura.</div>
+    </div>
+
+    <div class="game-layout">
+        <!-- Left Panel: Clicker Area -->
+        <section class="clicker-section">
+            <div class="score-container">
+                <h2 id="carrot-count" class="big-number">0</h2>
+                <div class="cps-display">Cenouras por segundo: <span id="cps-count">0</span></div>
+            </div>
+            
+            <div class="carrot-area">
+                <!-- Floating click numbers will be appended here -->
+                <button id="giant-carrot" class="giant-carrot" aria-label="Clicar Cenoura">🥕</button>
+            </div>
+
+            <!-- Settings / Save -->
+            <div class="controls-panel">
+                <button id="btn-save" class="btn-secondary">💾 Salvar</button>
+                <button id="btn-prestige" class="btn-prest">✨ Prestígio</button>
+                <button id="btn-wipe" class="btn-danger">🗑️ Resetar Tudo</button>
+            </div>
+        </section>
+
+        <!-- Middle Panel: Upgrades and Achievements -->
+        <section class="middle-section">
+            <div class="panel">
+                <div class="panel-header">
+                    <h3>🚀 Upgrades</h3>
+                </div>
+                <div class="upgrades-container" id="upgrades-list">
+                    <!-- Upgrades renderizados dinamicamente -->
+                </div>
+            </div>
+
+            <div class="panel">
+                <div class="panel-header">
+                    <h3>🏆 Conquistas (<span id="achievements-count">0</span>/20)</h3>
+                </div>
+                <div class="achievements-container" id="achievements-list">
+                    <!-- Achievements renderizados dinamicamente -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Right Panel: Buildings -->
+        <section class="buildings-section">
+            <div class="panel-header">
+                <h3>🏢 Construções</h3>
+                <div class="prestige-info hidden" id="prestige-info">
+                    ✨ Essência de Cenoura: <span id="essence-count">0</span> (+<span id="essence-bonus">0</span>% bônus)
+                </div>
+            </div>
+            <div class="buildings-list" id="buildings-list">
+                <!-- Buildings renderizados dinamicamente -->
+            </div>
+        </section>
+    </div>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
